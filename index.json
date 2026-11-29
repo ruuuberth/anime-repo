@@ -1110,19 +1110,19 @@
         "name": "AnimeYT.es",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animeytes",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.animeytes-v14.32.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.animeytes-v16.33.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeytes.png"
         },
-        "extensionLib": "14",
-        "versionCode": "32",
-        "versionName": "14.32",
+        "extensionLib": "16",
+        "versionCode": "33",
+        "versionName": "16.33",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "4742118265598399159",
             "name": "AnimeYT.es",
             "language": "es",
-            "homeUrl": "https://animeyt.es"
+            "homeUrl": "https://animeyt.cc"
           }
         ]
       },
@@ -1976,19 +1976,19 @@
         "name": "Tiodonghua.com",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.tiodonghua",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.tiodonghua-v14.27.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.tiodonghua-v16.28.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.tiodonghua.png"
         },
-        "extensionLib": "14",
-        "versionCode": "27",
-        "versionName": "14.27",
+        "extensionLib": "16",
+        "versionCode": "28",
+        "versionName": "16.28",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "6830054141432094072",
             "name": "Tiodonghua.com",
             "language": "es",
-            "homeUrl": "https://anime.tiodonghua.com"
+            "homeUrl": "https://tiodonghua.lat"
           }
         ]
       },
