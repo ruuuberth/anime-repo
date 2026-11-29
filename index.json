@@ -926,23 +926,19 @@
         "name": "123Anime",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.onetwothreeanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.onetwothreeanime-v14.4.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.onetwothreeanime-v14.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.onetwothreeanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "4",
-        "versionName": "14.4",
+        "versionCode": "5",
+        "versionName": "14.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "9168084761765988435",
             "name": "123Anime",
             "language": "en",
-            "homeUrl": "https://123animehub.cc",
-            "mirrorUrls": [
-              "https://123animehub.cc",
-              "https://123anime.la"
-            ]
+            "homeUrl": "https://123animehub.cc"
           }
         ]
       },
@@ -1567,26 +1563,6 @@
         ]
       },
       {
-        "name": "Jkhentai",
-        "packageName": "eu.kanade.tachiyomi.animeextension.es.jkhentai",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.jkhentai-v14.11.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.jkhentai.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "11",
-        "versionName": "14.11",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "5893372327521334179",
-            "name": "Jkhentai",
-            "language": "es",
-            "homeUrl": "https://www.jkhentai.net"
-          }
-        ]
-      },
-      {
         "name": "Katanime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.katanime",
         "resources": {
@@ -2089,26 +2065,6 @@
             "name": "VerSeriesOnline",
             "language": "es",
             "homeUrl": "https://www.verseriesonline.net"
-          }
-        ]
-      },
-      {
-        "name": "zeroanime",
-        "packageName": "eu.kanade.tachiyomi.animeextension.es.zeroanime",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.zeroanime-v14.15.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.zeroanime.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "15",
-        "versionName": "14.15",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "2089287837152010776",
-            "name": "zeroanime",
-            "language": "es",
-            "homeUrl": "https://www4.zeroanime.xyz"
           }
         ]
       },
