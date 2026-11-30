@@ -418,12 +418,12 @@
         "name": "Subsplease",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.subsplease",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.subsplease-v14.8.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.subsplease-v14.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.subsplease.png"
         },
         "extensionLib": "14",
-        "versionCode": "8",
-        "versionName": "14.8",
+        "versionCode": "9",
+        "versionName": "14.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "isTorrent": true,
         "sources": [
@@ -806,12 +806,12 @@
         "name": "Gotaku",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.gotaku",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.gotaku-v16.8.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.gotaku-v16.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.gotaku.png"
         },
         "extensionLib": "16",
-        "versionCode": "8",
-        "versionName": "16.8",
+        "versionCode": "9",
+        "versionName": "16.9",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1146,12 +1146,12 @@
         "name": "az-animex",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.azanimex",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.azanimex-v14.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.azanimex-v14.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.azanimex.png"
         },
         "extensionLib": "14",
-        "versionCode": "3",
-        "versionName": "14.3",
+        "versionCode": "4",
+        "versionName": "14.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1486,12 +1486,12 @@
         "name": "Hentaila",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaila",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.hentaila-v14.49.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.hentaila-v14.50.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaila.png"
         },
         "extensionLib": "14",
-        "versionCode": "49",
-        "versionName": "14.49",
+        "versionCode": "50",
+        "versionName": "14.50",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1526,12 +1526,12 @@
         "name": "HomeCine",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.homecine",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.homecine-v14.21.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.homecine-v14.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.homecine.png"
         },
         "extensionLib": "14",
-        "versionCode": "21",
-        "versionName": "14.21",
+        "versionCode": "22",
+        "versionName": "14.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1686,12 +1686,12 @@
         "name": "MetroSeries",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.metroseries",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.metroseries-v14.34.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.metroseries-v14.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.metroseries.png"
         },
         "extensionLib": "14",
-        "versionCode": "34",
-        "versionName": "14.34",
+        "versionCode": "35",
+        "versionName": "14.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1766,12 +1766,12 @@
         "name": "Pandrama",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pandrama",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.pandrama-v14.13.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.pandrama-v14.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pandrama.png"
         },
         "extensionLib": "14",
-        "versionCode": "13",
-        "versionName": "14.13",
+        "versionCode": "14",
+        "versionName": "14.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1826,12 +1826,12 @@
         "name": "PelisPlusPh",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisplusph",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.pelisplusph-v14.96.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.pelisplusph-v14.97.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisplusph.png"
         },
         "extensionLib": "14",
-        "versionCode": "96",
-        "versionName": "14.96",
+        "versionCode": "97",
+        "versionName": "14.97",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
