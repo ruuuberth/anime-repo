@@ -111,12 +111,12 @@
         "name": "Google Drive",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.googledrive",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.googledrive-v14.19.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.googledrive-v14.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.googledrive.png"
         },
         "extensionLib": "14",
-        "versionCode": "19",
-        "versionName": "14.19",
+        "versionCode": "20",
+        "versionName": "14.20",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -284,12 +284,12 @@
         "name": "MissAV",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.missav",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.missav-v14.34.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.missav-v14.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.missav.png"
         },
         "extensionLib": "14",
-        "versionCode": "34",
-        "versionName": "14.34",
+        "versionCode": "35",
+        "versionName": "14.35",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
