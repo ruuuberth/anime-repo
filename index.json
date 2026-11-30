@@ -309,12 +309,12 @@
         "name": "Movy",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.movy",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.movy-v16.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.movy-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.movy.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -581,12 +581,12 @@
         "name": "AniHQ",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.anihq",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.anihq-v16.4.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.anihq-v16.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anihq.png"
         },
         "extensionLib": "16",
-        "versionCode": "4",
-        "versionName": "16.4",
+        "versionCode": "5",
+        "versionName": "16.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -621,12 +621,12 @@
         "name": "AnimeKhor",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animekhor",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.animekhor-v14.30.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.animekhor-v14.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animekhor.png"
         },
         "extensionLib": "14",
-        "versionCode": "30",
-        "versionName": "14.30",
+        "versionCode": "31",
+        "versionName": "14.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -666,12 +666,12 @@
         "name": "AnimeParadise",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animeparadise",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.animeparadise-v16.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.animeparadise-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animeparadise.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
