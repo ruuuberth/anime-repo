@@ -51,12 +51,12 @@
         "name": "AniZone",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.anizone",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.anizone-v16.15.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.anizone-v16.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.anizone.png"
         },
         "extensionLib": "16",
-        "versionCode": "15",
-        "versionName": "16.15",
+        "versionCode": "16",
+        "versionName": "16.16",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -329,12 +329,12 @@
         "name": "Newgrounds",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.newgrounds",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.newgrounds-v14.2.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.newgrounds-v14.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.newgrounds.png"
         },
         "extensionLib": "14",
-        "versionCode": "2",
-        "versionName": "14.2",
+        "versionCode": "3",
+        "versionName": "14.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -397,12 +397,12 @@
         "name": "Stremio",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.stremio",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.stremio-v16.13.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.stremio-v16.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.stremio.png"
         },
         "extensionLib": "16",
-        "versionCode": "13",
-        "versionName": "16.13",
+        "versionCode": "14",
+        "versionName": "16.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "isTorrent": true,
         "sources": [
@@ -480,12 +480,12 @@
         "name": "Torrentio Anime (Torrent / Debrid)",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.torrentioanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.torrentioanime-v16.25.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.torrentioanime-v16.26.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.torrentioanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "25",
-        "versionName": "16.25",
+        "versionCode": "26",
+        "versionName": "16.26",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "isTorrent": true,
         "sources": [
@@ -541,12 +541,12 @@
         "name": "YFantasy",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.yfantasy",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.yfantasy-v16.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.yfantasy-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.yfantasy.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -601,12 +601,12 @@
         "name": "Anikage",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.anikage",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.anikage-v14.8.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.anikage-v14.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anikage.png"
         },
         "extensionLib": "14",
-        "versionCode": "8",
-        "versionName": "14.8",
+        "versionCode": "9",
+        "versionName": "14.9",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -946,12 +946,12 @@
         "name": "UniqueStream",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.uniquestream",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.uniquestream-v16.10.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-en.uniquestream-v16.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.uniquestream.png"
         },
         "extensionLib": "16",
-        "versionCode": "10",
-        "versionName": "16.10",
+        "versionCode": "11",
+        "versionName": "16.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -966,12 +966,12 @@
         "name": "AnimeAv1",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animeav1",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.animeav1-v16.11.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.animeav1-v16.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeav1.png"
         },
         "extensionLib": "16",
-        "versionCode": "11",
-        "versionName": "16.11",
+        "versionCode": "12",
+        "versionName": "16.12",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1126,12 +1126,12 @@
         "name": "AsiaLiveAction",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.asialiveaction",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.asialiveaction-v14.55.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.asialiveaction-v14.56.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.asialiveaction.png"
         },
         "extensionLib": "14",
-        "versionCode": "55",
-        "versionName": "14.55",
+        "versionCode": "56",
+        "versionName": "14.56",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1646,12 +1646,12 @@
         "name": "LegionAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.legionanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.legionanime-v14.53.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.legionanime-v14.54.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.legionanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "53",
-        "versionName": "14.53",
+        "versionCode": "54",
+        "versionName": "14.54",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1706,12 +1706,12 @@
         "name": "MhdFlix",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.mhdflix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.mhdflix-v14.25.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.mhdflix-v14.26.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.mhdflix.png"
         },
         "extensionLib": "14",
-        "versionCode": "25",
-        "versionName": "14.25",
+        "versionCode": "26",
+        "versionName": "14.26",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1806,12 +1806,12 @@
         "name": "PelisPlusHD",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisplushd",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.pelisplushd-v14.97.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.pelisplushd-v14.98.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisplushd.png"
         },
         "extensionLib": "14",
-        "versionCode": "97",
-        "versionName": "14.97",
+        "versionCode": "98",
+        "versionName": "14.98",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1866,12 +1866,12 @@
         "name": "Samato's Den: Videos",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.samatodenvideos",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.samatodenvideos-v14.1.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.samatodenvideos-v14.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.samatodenvideos.png"
         },
         "extensionLib": "14",
-        "versionCode": "1",
-        "versionName": "14.1",
+        "versionCode": "2",
+        "versionName": "14.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1992,12 +1992,12 @@
         "name": "VerAni.me",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.veranime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.veranime-v14.8.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.veranime-v14.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.veranime.png"
         },
         "extensionLib": "14",
-        "versionCode": "8",
-        "versionName": "14.8",
+        "versionCode": "9",
+        "versionName": "14.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
