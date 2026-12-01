@@ -1,19 +1,19 @@
-# Ruuberth Aniyomi Extensions
+# Extensiones de Aniyomi de Ruuberth
 
-Published extension repository for **Aniyomi / Anikku / Animiru**.
+Repositorio de extensiones publicado para **Aniyomi / Anikku / Animiru**.
 
-- Source code: https://github.com/ruuuberth/anime-extensions
-- Add this repository in the app with:
+- Código fuente: https://github.com/ruuuberth/anime-extensions
+- Añade este repositorio en la aplicación con:
   `https://raw.githubusercontent.com/ruuuberth/anime-repo/repo/index.min.json`
 
-| File | Purpose |
+| Archivo | Finalidad |
 |---|---|
-| `repo.json` | Repository metadata and signing-key fingerprint (`index_v2` points to the protobuf index) |
-| `index.min.json` | Legacy JSON index (one entry per extension) |
-| `index.json` | Protobuf index in JSON form |
-| `index.pb` | Protobuf index (gzipped) |
-| `apk/` | Extension APKs |
-| `icon/` | Extension icons |
+| `repo.json` | Metadatos del repositorio y huella de la clave de firma (`index_v2` apunta al índice protobuf) |
+| `index.min.json` | Índice JSON heredado (una entrada por extensión) |
+| `index.json` | Índice protobuf en formato JSON |
+| `index.pb` | Índice protobuf (comprimido con gzip) |
+| `apk/` | APK de las extensiones |
+| `icon/` | Iconos de las extensiones |
 
-The `repo` branch is written by the `publish` job of the
-[anime-extensions](https://github.com/ruuuberth/anime-extensions) workflow.
+La rama `repo` se actualiza mediante el trabajo `publish` del flujo de trabajo de
+[anime-extensions](https://github.com/ruuuberth/anime-extensions).
