@@ -284,12 +284,12 @@
         "name": "MissAV",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.missav",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.missav-v14.35.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.missav-v14.36.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.missav.png"
         },
         "extensionLib": "14",
-        "versionCode": "35",
-        "versionName": "14.35",
+        "versionCode": "36",
+        "versionName": "14.36",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -501,12 +501,12 @@
         "name": "Xnxx",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.xnxx-v14.5.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.xnxx-v14.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.xnxx.png"
         },
         "extensionLib": "14",
-        "versionCode": "5",
-        "versionName": "14.5",
+        "versionCode": "6",
+        "versionName": "14.6",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -521,12 +521,12 @@
         "name": "Xvideos",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.xvideos",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.xvideos-v14.5.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.xvideos-v14.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.xvideos.png"
         },
         "extensionLib": "14",
-        "versionCode": "5",
-        "versionName": "14.5",
+        "versionCode": "6",
+        "versionName": "14.6",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1506,12 +1506,12 @@
         "name": "HentaiTk",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaitk",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.hentaitk-v14.32.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.hentaitk-v14.33.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaitk.png"
         },
         "extensionLib": "14",
-        "versionCode": "32",
-        "versionName": "14.32",
+        "versionCode": "33",
+        "versionName": "14.33",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1926,12 +1926,12 @@
         "name": "TioanimeH",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.tioanimeh",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.tioanimeh-v14.42.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.tioanimeh-v14.43.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.tioanimeh.png"
         },
         "extensionLib": "14",
-        "versionCode": "42",
-        "versionName": "14.42",
+        "versionCode": "43",
+        "versionName": "14.43",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
