@@ -2049,26 +2049,6 @@
         ]
       },
       {
-        "name": "VerSeriesOnline",
-        "packageName": "eu.kanade.tachiyomi.animeextension.es.verseriesonline",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.verseriesonline-v14.26.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.verseriesonline.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "26",
-        "versionName": "14.26",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "8058040181507333420",
-            "name": "VerSeriesOnline",
-            "language": "es",
-            "homeUrl": "https://www.verseriesonline.net"
-          }
-        ]
-      },
-      {
         "name": "Zonaleros",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.zonaleros",
         "resources": {
