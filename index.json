@@ -1763,26 +1763,6 @@
         ]
       },
       {
-        "name": "Pandrama",
-        "packageName": "eu.kanade.tachiyomi.animeextension.es.pandrama",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.pandrama-v14.14.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pandrama.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "14",
-        "versionName": "14.14",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "8290662435507939982",
-            "name": "Pandrama",
-            "language": "es",
-            "homeUrl": "https://pandrama.com"
-          }
-        ]
-      },
-      {
         "name": "PelisForte",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisforte",
         "resources": {
