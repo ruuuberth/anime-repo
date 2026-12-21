@@ -31,12 +31,12 @@
         "name": "AnimeXin",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.animexin",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.animexin-v14.35.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.animexin-v14.36.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.animexin.png"
         },
         "extensionLib": "14",
-        "versionCode": "35",
-        "versionName": "14.35",
+        "versionCode": "36",
+        "versionName": "14.36",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
