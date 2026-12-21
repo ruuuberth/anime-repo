@@ -31,12 +31,12 @@
         "name": "AnimeXin",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.animexin",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.animexin-v14.34.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-all.animexin-v14.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.animexin.png"
         },
         "extensionLib": "14",
-        "versionCode": "34",
-        "versionName": "14.34",
+        "versionCode": "35",
+        "versionName": "14.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1043,7 +1043,7 @@
         ]
       },
       {
-        "name": "AnimeMovil",
+        "name": "TVAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animemovil",
         "resources": {
           "apkUrl": "https://cdn.jsdelivr.net/gh/ruuuberth/anime-repo@repo/apk/aniyomi-es.animemovil-v14.52.apk",
@@ -1052,13 +1052,13 @@
         "extensionLib": "14",
         "versionCode": "52",
         "versionName": "14.52",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "3892773447316414021",
-            "name": "AnimeMovil",
+            "name": "TVAnime",
             "language": "es",
-            "homeUrl": "https://animemeow.xyz"
+            "homeUrl": "https://tvanime.tv"
           }
         ]
       },
